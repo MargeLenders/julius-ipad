@@ -260,6 +260,18 @@ Abre **Julius** en la pantalla de inicio de tu iPad. El juego detectará automá
 
 ---
 
+## ☕ Apoya el Proyecto
+
+Si valoras el esfuerzo de portar Julius (Caesar III) a iPadOS y disfrutas jugándolo de forma nativa en Apple Silicon, ¡invítame a un café para apoyar futuras actualizaciones y mantenimiento!
+
+<p align="center">
+  <a href="https://www.buymeacoffee.com/margelenders" target="_blank">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="50" width="210">
+  </a>
+</p>
+
+---
+
 ## ⚖️ Aviso Legal y Licencias
 
 * **Caesar III**: © 1998 Sierra On-Line, Inc. / Activision. Todos los derechos reservados. Ni este repositorio ni sus colaboradores distribuyen archivos comerciales, gráficos ni música con copyright. Debes suministrar tu propia copia legítima de Caesar III.
